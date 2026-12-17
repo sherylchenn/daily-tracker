@@ -26,7 +26,15 @@ Every entry appears on one calendar.
 - **Calendar**: one combined calendar. Each day is shaded with its mood color and shows its sentence and emotion tags.
 - **Edit past days**: you can go back and edit or fill in any past day.
 
+## Platform
+
+The first version is a native Mac app built with SwiftUI.
+
+- **Why a Mac app**: it can run in the background and show the 9 pm–1 am pop-ups on its own. A website can't do that without a separate helper program.
+- **Phone later**: SwiftUI code can be largely reused for an iPhone app.
+- **Personal use**: it runs on your own Mac, so there's no App Store review or paid developer account.
+
 ## Roadmap
 
-1. **Computer version**: the first version.
-2. **Phone app**: later.
+1. **Mac app**: the first version.
+2. **iPhone app**: later, reusing the SwiftUI code.
